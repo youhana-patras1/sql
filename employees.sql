@@ -60,3 +60,11 @@ VALUES
 SELECT * FROM employees;
 SELECT DISTINCT City FROM employees;
 SELECT DISTINCT City, Designation FROM employees;       
+SELECT * FROM employees
+WHERE Salary > 50000
+SELECT * FROM employees
+WHERE City = 'Karachi'
+SELECT * FROM employees
+ORDER BY Salary DESC;
+SELECT * FROM employees
+ORDER BY Salary ASC;
